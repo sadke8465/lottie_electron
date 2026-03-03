@@ -15,6 +15,8 @@ interface AssetCardProps {
     currentFrame: number;
 }
 
+const EMPTY_OBJ: Record<string, string> = {};
+
 const AssetCard: React.FC<AssetCardProps> = React.memo(({ asset, currentFrame }) => {
     const [isExpanded, setIsExpanded] = useState(false);
 
@@ -33,7 +35,7 @@ const AssetCard: React.FC<AssetCardProps> = React.memo(({ asset, currentFrame })
     const setTransformDiff = useEditorStore(state => state.setTransformDiff);
     const setTokenDiff = useEditorStore(state => state.setTokenDiff);
     // Only subscribe tokenDiffs if card is expanded and has colors
-    const tokenDiffs = useEditorStore(state => isExpanded && asset.colors?.length ? state.tokenDiffs : {});
+    const tokenDiffs = useEditorStore(state => isExpanded && asset.colors?.length ? state.tokenDiffs : EMPTY_OBJ);
 
     const isSelected = selectedAssetId === asset.id;
     const visibility = getVisibilityData(asset);
