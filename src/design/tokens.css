@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-Variable.woff2') format('woff2-variations');
+    font-weight: 100 900;
+    font-style: auto;
+    font-display: swap;
+}
+
+@layer base {
+    :root {
+        /* FOUNDATION */
+        --bg: #F2F2F7;
+        --surface: #FFFFFF;
+        --surface-2: #F4F4F6;
+        --surface-3: #E8E8ED;
+        --border: rgba(0, 0, 0, 0.06);
+        --border-strong: rgba(0, 0, 0, 0.12);
+
+        /* TEXT */
+        --text-1: #1C1C1E;
+        --text-2: #636366;
+        --text-3: #AEAEB2;
+        --text-inverse: #FFFFFF;
+
+        /* CATEGORY COLORS */
+        /* SHAPE (Blue) */
+        --shape-bg: #EBF5FF;
+        --shape-light: #DBEAFE;
+        --shape-medium: #60A5FA;
+        --shape-bold: #2563EB;
+        --shape-text: #1E40AF;
+
+        /* IMAGE (Purple) */
+        --image-bg: #F3F0FF;
+        --image-light: #EDE9FE;
+        --image-medium: #A78BFA;
+        --image-bold: #7C3AED;
+        --image-text: #5B21B6;
+
+        /* TEXT LAYER (Amber) */
+        --text-layer-bg: #FFF8EB;
+        --text-layer-light: #FEF3C7;
+        --text-layer-medium: #FBBF24;
+        --text-layer-bold: #D97706;
+        --text-layer-text: #92400E;
+
+        /* TRANSFORM (Teal) */
+        --transform-bg: #ECFDF5;
+        --transform-light: #D1FAE5;
+        --transform-medium: #34D399;
+        --transform-bold: #059669;
+        --transform-text: #065F46;
+
+        /* SEMANTIC STATUS */
+        --success: #34C759;
+        --success-bg: #ECFDF0;
+        --warning: #FF9500;
+        --warning-bg: #FFF8EB;
+        --danger: #FF3B30;
+        --danger-bg: #FFF1F0;
+        --info: #007AFF;
+        --info-bg: #EBF5FF;
+
+        /* ACCENT */
+        --accent: #007AFF;
+        --accent-hover: #0066DD;
+        --accent-pressed: #0055CC;
+        --accent-subtle: rgba(0, 122, 255, 0.08);
+        --accent-glow: rgba(0, 122, 255, 0.30);
+
+        /* TYPOGRAPHY */
+        --text-2xs: 9px;
+        --text-xs: 10px;
+        --text-sm: 11px;
+        --text-base: 12px;
+        --text-md: 13px;
+        --text-lg: 15px;
+        --text-xl: 18px;
+        --text-2xl: 24px;
+
+        /* SPACING */
+        --space-1: 4px;
+        --space-2: 8px;
+        --space-3: 12px;
+        --space-4: 16px;
+        --space-5: 20px;
+        --space-6: 24px;
+
+        /* BORDER RADIUS */
+        --radius-xs: 6px;
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+        --radius-xl: 22px;
+        --radius-full: 9999px;
+
+        /* ELEVATION */
+        --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+        --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
+        --shadow-glow: 0 4px 20px var(--accent-glow);
+    }
+
+    body {
+        @apply bg-bg text-text-1 font-sans;
+        margin: 0;
+        display: flex;
+        min-width: 320px;
+        min-height: 100vh;
+    }
+
+    #root {
+        width: 100%;
+    }
+
+    /* Utility classes mentioned in design spec */
+    .tabular-nums {
+        font-variant-numeric: tabular-nums;
+    }
+}

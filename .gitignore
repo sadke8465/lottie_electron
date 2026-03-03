@@ -1,0 +1,18 @@
+# node_modules
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+*.out
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+.env
+.antigravity/
+.gemini/
